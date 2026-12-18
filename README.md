@@ -1,4 +1,4 @@
-# Belraethra Ltd Sales and Profit Analysis
+# Belraetha Ltd Sales and Profit Analysis
 
 ## 1. Project Overview
 
